@@ -1,0 +1,26 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Database dumps in the project root
+/*.sql
+
+# CodeIgniter runtime files
+/writable/**
+!/writable/*/
+!/writable/**/.htaccess
+!/writable/**/index.html
+!/writable/**/.gitkeep
+
+# Uploaded files
+/public/uploads/*
+!/public/uploads/.htaccess
+!/public/uploads/index.html
+!/public/uploads/.gitkeep
+
+# Local dependencies and OS files
+/vendor/
+.DS_Store
+Thumbs.db
